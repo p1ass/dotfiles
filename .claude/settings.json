@@ -70,6 +70,11 @@
           {
             "type": "command",
             "command": "$HOME/.claude/hooks/notify-with-summary.sh"
+          },
+          {
+            "type": "command",
+            "command": "$HOME/.claude/hooks/lang-check.py",
+            "timeout": 15
           }
         ]
       }
