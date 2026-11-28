@@ -79,3 +79,5 @@ fi
 
 # Added by Antigravity CLI installer
 export PATH="/Users/p1ass/.local/bin:$PATH"
+export AWS_SESSION_TOKEN_TTL=36h
+export AWS_CHAINED_SESSION_TOKEN_TTL=36h
