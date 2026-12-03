@@ -70,11 +70,6 @@
           {
             "type": "command",
             "command": "$HOME/.claude/hooks/notify-with-summary.sh"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/lang-check.py",
-            "timeout": 15
           }
         ]
       }
@@ -89,10 +84,19 @@
     "skill-creator@claude-plugins-official": true,
     "feature-dev@claude-plugins-official": true,
     "code-simplifier@claude-plugins-official": true,
-    "claude-md-management@claude-plugins-official": true
+    "claude-md-management@claude-plugins-official": true,
+    "lang-check@p1ass-plugins": true
   },
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "extraKnownMarketplaces": {
+    "p1ass-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "p1ass/claude-plugins"
+      }
+    }
   }
 }
