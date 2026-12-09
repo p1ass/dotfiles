@@ -10,7 +10,7 @@ fi
 source "$HOME/.zshrc.path"
 
 # Terraform
-export TF_CLI_ARGS_plan="--parallelism=50"
+export TF_CLI_ARGS_plan="--parallelism=50 -minimal-refresh"
 export TF_CLI_ARGS_apply="--parallelism=50"
 
 # Environment variables
@@ -81,3 +81,6 @@ fi
 export PATH="/Users/p1ass/.local/bin:$PATH"
 export AWS_SESSION_TOKEN_TTL=36h
 export AWS_CHAINED_SESSION_TOKEN_TTL=36h
+
+# FIDO鍵でのssh時にXQuartz経由で存在しないssh-askpassを呼ばないようにする
+unset DISPLAY
